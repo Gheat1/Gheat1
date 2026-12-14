@@ -34,6 +34,7 @@ devops · IT · server management · networking · bare-metal rack
 <a href="https://pantheon.run">pantheon.run</a> &nbsp;·&nbsp;
 <a href="https://kozyn.net">kozyn.net</a> &nbsp;·&nbsp;
 <a href="https://teralis.dev">teralis.dev</a> &nbsp;·&nbsp;
+<a href="https://vitrel.app”>vitrel.app</a> &nbsp;·&nbsp;
 <a href="mailto:contact@gheat.net">contact</a>
 </sub>
 </div>
